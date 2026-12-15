@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ôn phỏng vấn hành chính văn phòng</title>
+  <meta name="description" content="Bộ câu hỏi phỏng vấn hành chính văn phòng: câu hỏi chuyên môn, câu hỏi ứng xử tình huống và cẩm nang trả lời, có câu trả lời mẫu.">
+  <!-- Phông chữ Google (khi không có mạng sẽ tự dùng phông của máy) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <span class="tab">Ôn phỏng vấn</span>
+    <h1>Bộ câu hỏi phỏng vấn hành chính văn phòng</h1>
+    <p class="lede">Câu hỏi chuyên môn và câu hỏi ứng xử tình huống, có câu trả lời mẫu theo nhiều góc độ. Bấm vào một câu hỏi để xem câu trả lời, bấm lần nữa để đóng.</p>
+    <div class="figs" id="figs"></div>
+  </div>
+</header>
+
+<div class="tools">
+  <div class="wrap">
+    <div class="row">
+      <div class="search">
+        <label class="sr" for="q">Tìm câu hỏi</label>
+        <input id="q" type="search" placeholder="Tìm câu hỏi hoặc nội dung trả lời, ví dụ: thử việc, con dấu, khách hàng…" autocomplete="off">
+        <button class="clr" id="clr" type="button" aria-label="Xóa ô tìm kiếm" hidden>×</button>
+      </div>
+      <div class="seg" id="lv" role="group" aria-label="Lọc theo mức độ">
+        <button type="button" data-lv="all" aria-pressed="true">Tất cả</button>
+        <button type="button" data-lv="de" aria-pressed="false">Dễ</button>
+        <button type="button" data-lv="tb" aria-pressed="false">Trung bình</button>
+        <button type="button" data-lv="kho" aria-pressed="false">Khó</button>
+      </div>
+      <label class="chk"><input type="checkbox" id="todo"> Chỉ câu chưa thuộc</label>
+      <button class="btn" id="openAll" type="button">Mở tất cả</button>
+      <button class="btn" id="closeAll" type="button">Đóng tất cả</button>
+      <button class="btn pri" id="rnd" type="button">Câu ngẫu nhiên</button>
+    </div>
+    <nav class="tabs" id="tabs" aria-label="Nhóm câu hỏi"></nav>
+  </div>
+</div>
+
+<div class="wrap main">
+  <nav class="nav" id="nav" aria-label="Các phần"></nav>
+  <main id="list"><p class="empty">Đang tải nội dung…</p></main>
+</div>
+
+<footer>
+  <div class="wrap">
+    Các quy định pháp luật trong nội dung được tổng hợp đến cuối năm 2026; hãy kiểm tra lại văn bản gốc trước buổi phỏng vấn.
+    Đánh dấu “đã thuộc” chỉ lưu trên trình duyệt bạn đang dùng.
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
